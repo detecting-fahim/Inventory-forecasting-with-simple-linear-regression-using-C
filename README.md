@@ -1,20 +1,9 @@
 # Inventory-forecasting-with-simple-linear-regression-using-C
 
-## Output Demonstration
-
 ### Input-Output Process
 <p align="center">
   <img src="output_demonstration/input_process.png" width="50%">
   <img src="output_demonstration/output_process.png" width="40%">
-</p>
-
-### Output Format
-<p align="center">
-  <img src="output_demonstration/report/report-1.png" width="25%">
-  <img src="output_demonstration/report/report-2.png" width="25%">
-  <img src="output_demonstration/report/report-3.png" width="25%">
-  <img src="output_demonstration/report/report-4.png" width="25%">
-  <img src="output_demonstration/report/report-5.png" width="25%">
 </p>
 
 ## Project Features
@@ -65,3 +54,11 @@ Requirements:
 - GCC
 - GNUplot
 - LaTeX with pdflatex
+### Output Format
+<p align="center">
+  <img src="output_demonstration/report/report-1.png" width="25%">
+  <img src="output_demonstration/report/report-2.png" width="25%">
+  <img src="output_demonstration/report/report-3.png" width="25%">
+  <img src="output_demonstration/report/report-4.png" width="25%">
+  <img src="output_demonstration/report/report-5.png" width="25%">
+</p>
