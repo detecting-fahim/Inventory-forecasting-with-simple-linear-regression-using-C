@@ -3,14 +3,20 @@ This is my first ever C project. I'm grateful for my friend to advice me like ma
 
 ## Output Demonstration
 
-### Input Process
-![Input Process](output_demonstration/input_process.png)
+### Input-Output Process
+<p align="center">
+  <img src="output_demonstration/input_process.png" width="50%">
+  <img src="output_demonstration/output_process.png" width="40%">
+</p>
 
-### Output Process
-![Output Process](output_demonstration/output_process.png)
-
-### Report
-[Full report (PDF)](output_demonstration/report)
+### Output Format
+<p align="center">
+  <img src="output_demonstration/report/report-1.png" width="25%">
+  <img src="output_demonstration/report/report-2.png" width="25%">
+  <img src="output_demonstration/report/report-3.png" width="25%">
+  <img src="output_demonstration/report/report-4.png" width="25%">
+  <img src="output_demonstration/report/report-5.png" width="25%">
+</p>
 
 ## Project Features
 
