@@ -4,10 +4,10 @@ This is my first ever C project. I'm grateful for my friend to advice me like ma
 ## Output Demonstration
 
 ### Input Process
-![Input Process](output_demonstration/input_process_1.png)
+![Input Process](output_demonstration/input_process.png)
 
 ### Output Process
-![Output Process](output_demonstration/output_process_1.png)
+![Output Process](output_demonstration/output_process.png)
 
 ### Report
 [Full report (PDF)](output_demonstration/report.pdf)
