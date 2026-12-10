@@ -10,7 +10,7 @@ This is my first ever C project. I'm grateful for my friend to advice me like ma
 ![Output Process](output_demonstration/output_process.png)
 
 ### Report
-[Full report (PDF)](output_demonstration/report.pdf)
+[Full report (PDF)](output_demonstration/report.png)
 
 ## Project Features
 
